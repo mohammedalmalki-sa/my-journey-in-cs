@@ -12,6 +12,38 @@
 
 .calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.calday{min-height:83px;padding:7px;text-align:right;display:flex;flex-direction:column;gap:4px;overflow:hidden}.calday[aria-selected=true]{border:2px solid var(--accent)}.calday.today{background:var(--panel2)}.caldot{font-size:11px;color:var(--accent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.calblank{opacity:.3}.calendar-head{text-align:center;font-size:12px;color:var(--muted)}.heatmap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px}.heatcell{aspect-ratio:1;min-height:12px;border-radius:5px;border:1px solid var(--line);display:grid;place-items:center;font-size:9px;color:var(--text)}.achievement{padding:15px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}.achievement.locked{opacity:.55}.achievement b{display:block}.readiness{display:grid;gap:8px;min-width:0}.readiness input{padding:0;accent-color:var(--accent)}.readiness output{font-variant-numeric:tabular-nums}.focusroom[data-scene=forest]{background:radial-gradient(ellipse at 20% 25%,#4c6958 0%,transparent 40%),radial-gradient(ellipse at 80% 110%,#524336 0%,transparent 65%),#152923}.focusroom:after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(circle at 18% 28%,#a9e2bd36,transparent 20%),radial-gradient(circle at 78% 70%,#f6d0a02b,transparent 25%);animation:ambient 16s ease-in-out infinite alternate;pointer-events:none}.focusroom[data-scene=rain]:after{background:repeating-linear-gradient(115deg,transparent 0 32px,#c2dcf72b 33px 34px,transparent 35px 74px);animation:rainfall 3s linear infinite}.focusroom[data-scene=rain]{background:linear-gradient(145deg,#162b3b,#233b3b)}@keyframes ambient{from{transform:scale(1) translate(-2%,0)}to{transform:scale(1.16) translate(3%,-3%)}}@keyframes rainfall{from{background-position:0 0}to{background-position:74px 110px}}@media(prefers-reduced-motion:reduce){.focusroom:after{animation:none}}.mini{font-size:12px;padding:5px 8px}.file-name{overflow-wrap:anywhere}.notice-list{border-right:3px solid var(--accent);padding:8px 12px;background:var(--panel2);border-radius:8px}.focusroom:fullscreen{min-height:100vh;width:100vw;border-radius:0}.inline-actions{display:flex;gap:6px;flex-wrap:wrap}.inline-actions button{font-size:12px;padding:6px 9px}
 @media(max-width:600px){.calday{min-height:56px;padding:4px;font-size:12px}.caldot{font-size:9px}.calendar-grid{gap:3px}.heatmap{grid-template-columns:repeat(8,minmax(0,1fr))}}
+
+/* Responsive containment: allow grid and flex descendants to shrink to available width. */
+.shell{grid-template-columns:238px minmax(0,1fr);width:100%}
+.sidebar,.nav,.page,.grid,.stack,.hero,.focusroom,.focusroom>div,.top>div,.sectionhead>*,.row>*,.settingrow>*,.calendar-grid,.heatmap{min-width:0;max-width:100%}
+.stack{grid-template-columns:minmax(0,1fr)}
+.two{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.formgrid>*,.grid>*,.stack>*,.field>*{min-width:0;max-width:100%}
+button,input,select,textarea{max-width:100%}
+button{overflow-wrap:anywhere}
+.nav button{overflow-wrap:normal}
+h1,h2,h3,p,.note,.muted,.journalentry{overflow-wrap:anywhere}
+.chartcol small{max-width:100%;text-align:center;overflow-wrap:anywhere}
+.item{flex-wrap:wrap}
+.item .body{flex:1 1 110px}
+.item button,.item input[type=checkbox]{flex:none}
+.readiness{flex:1 1 100px;max-width:180px}
+@media(max-width:900px){
+.shell,.two{grid-template-columns:minmax(0,1fr)}
+.sidebar{width:100%;max-width:100%;min-width:0;overflow:hidden}
+.nav{width:100%;min-width:0;overflow-x:auto;overscroll-behavior-inline:contain;flex-wrap:nowrap}
+.nav button{flex:0 0 auto}
+main{width:100%;max-width:100%;min-width:0}
+}
+@media(max-width:460px){
+.formgrid{grid-template-columns:minmax(0,1fr)}
+.field{min-width:0}
+.row>.field{flex:1 1 110px}
+.calday{min-width:0;max-width:100%}
+.top{gap:8px}
+.top button{flex:none}
+}
+
 </style>
 </head>
 <body><div class="shell">
