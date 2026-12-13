@@ -1,0 +1,20 @@
+name: Study Space browser tests
+on:
+  push:
+    branches: [personal-study-with-me]
+    paths: ['study-with-me/**', '.github/workflows/study-space-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node study-with-me/smoke-test.cjs
