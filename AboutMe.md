@@ -1,81 +1,13 @@
-# 👋 Hi, I'm Mohammed AlMalki
+# About Mohammed Al-Maliki
 
-Welcome to my learning journey repository!  
-This is where I document my progress, projects, notes, and experiments in **Computer Science**, **Cybersecurity**, and **Software Development**.
+I am an undergraduate student in Cybersecurity at the University of Jeddah, Saudi Arabia. I have completed Level 3 and am preparing for Level 4.
 
----
+My interests are cyber defense, security engineering, secure systems and programming. My academic foundation includes C and Java fundamentals, Rust secure programming, MIPS assembly, computer organization, relational databases, statistics and linear algebra. I am developing practical networking, operating systems, security monitoring and incident investigation skills.
 
-## 🧑‍💻 About Me
+This is an academic learning portfolio. I am not claiming professional security engineering experience or a completed certification. The defensive lab projects were prepared with AI assistance and are intended for independent study and verification.
 
-- 🎓 Computer Science Student  
-- 🔐 Interested in Cybersecurity and Ethical Hacking  
-- 💡 I enjoy learning by building projects and solving problems  
-- 🐧 Familiar with Linux environments (Kali Linux)
-- ✅ Google Cybersecurity Certificate holder
+- [Academic projects and coursework](academic/README.md)
+- [Defensive learning lab](labs/cyber-defense/README.md)
+- [LinkedIn](https://www.linkedin.com/in/mohammed-al-maliki-a419b03a5/)
 
----
-
-## 🧰 Skills & Knowledge
-
-### ✅ Programming & Development
-- HTML / CSS  
-- C Programming  
-- Basic problem solving and algorithms
-
-### ✅ Cybersecurity
-- Basic knowledge of Kali Linux tools  
-- Security fundamentals (SOC concepts, incident response basics)  
-- Understanding of common threats and security controls
-
-### ✅ Tools
-- Git & GitHub  
-- Linux (Kali Linux)
-
----
-
-## 🎯 Goals
-
-✅ My goals for this year:
-- Strengthen my programming fundamentals (Java, SQL, and projects)
-- Build a strong GitHub portfolio
-- Create cybersecurity-related tools and scripts
-- Learn networking concepts (Network+ later)
-- Participate in CTF challenges and cybersecurity labs
-
----
-
-## 📌 What You’ll Find Here
-
-This repository includes:
-
-### 📝 Notes
-- Summaries of what I learn daily/weekly
-- Cybersecurity topics & fundamentals
-- Programming notes and references
-
-### 💻 Projects (coming soon)
-- Small programs in C
-- Web development practice
-- Cybersecurity mini-projects
-
-### 🧪 Experiments
-- Linux commands and scripts
-- Tool testing and security lab notes
-
----
-
-## 🗂️ Repository Structure (Planned)
-
-```bash
-my-journey-in-cs/
-│── README.md
-│── notes/
-│   ├── cybersecurity/
-│   ├── programming/
-│── projects/
-│   ├── c-projects/
-│   ├── web-projects/
-│   ├── cybersecurity-tools/
-│── labs/
-│   ├── kali-linux/
-│   ├── ctfs/
+My goal is to develop demonstrable, documented skills and prepare for student internships.
