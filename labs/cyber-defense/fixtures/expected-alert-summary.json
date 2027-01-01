@@ -1,0 +1,15 @@
+{
+  "alert_count": 4,
+  "input_sha256": "1a724edc4c6d5e889c088b340f3a3e278f63de63c95be7d670b4742861565d3a",
+  "rules": {
+    "AUTH-001": 1,
+    "AUTH-002": 1,
+    "FIM-001": 1,
+    "IAM-001": 1
+  },
+  "scope": "offline lab; counts are not proof of compromise",
+  "severities": {
+    "high": 1,
+    "medium": 3
+  }
+}
