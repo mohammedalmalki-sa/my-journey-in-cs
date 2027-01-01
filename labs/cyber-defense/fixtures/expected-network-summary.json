@@ -1,0 +1,16 @@
+{
+  "destinations": {
+    "192.0.2.10": 3,
+    "198.51.100.53": 1,
+    "203.0.113.20": 2
+  },
+  "frame_count": 6,
+  "input_sha256": "6496fb59c7bd2515e4984f7eb7bec81e9eaee4300c44d345065a188b2bf4a08b",
+  "protocols": {
+    "DNS": 2,
+    "TCP": 2,
+    "TLS": 2
+  },
+  "scope": "offline lab; observed metadata only",
+  "total_bytes": 1654
+}

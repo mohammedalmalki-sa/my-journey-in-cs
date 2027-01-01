@@ -1,0 +1,38 @@
+# Academic Project Evidence
+
+The following summaries describe coursework and personal contributions. Original group submissions are intentionally not republished because they may contain classmates' work or identifying information. This is not a claim of independent ownership of entire team projects.
+
+## Campus Cafe — Computer Organization and Architecture
+
+**Course:** CECS 217 | **Technology:** MIPS assembly | **Type:** team coursework, Level 3
+
+The project models a simple cafe ordering workflow. My documented contribution focused on menu display, item selection and quantity input using system calls, branches, validation and loop-based error handling.
+
+- Displayed menu and prompts.
+- Checked item selection range and rejected non-positive quantities.
+- Routed invalid input back to the order loop.
+
+The available source excerpt covers my input and control-flow portion, not a complete runnable team submission. An independent practice extension is to implement and test arithmetic bounds and a complete order summary.
+
+## Medical Equipment Maintenance System — Introduction to Databases
+
+**Technology:** SQL and relational data modeling | **Type:** team coursework
+
+The project models equipment, maintenance requests, technicians, suppliers and records. The submitted task allocation lists my contributions as the introduction, entity and attribute definitions, logical modeling and SQL coding.
+
+Learning evidence includes table creation, data insertion, queries, joins and stored procedures. The full group report is not included.
+
+## Secure Programming — Rust (CECY 211)
+
+**Type:** Level 3 coursework
+
+Coursework included ownership and borrowing, collections, options/results, error handling, files, threads and message passing. Future independent exercises will document input validation and testable secure processing. The AI-assisted detection prototype is a study project, not a substitute for demonstrating these concepts independently.
+
+## Other Level 3 courses
+
+- Statistics — probability and data interpretation.
+- Linear algebra — systems, matrices and transformations.
+
+## Evidence policy
+
+For new independent projects, include assignment scope, individual contribution, environment/version, setup, test cases, observed results, limitations and date. Share course materials only when permitted; never publish classmates' personal information or unpublished assessments.

@@ -1,0 +1,21 @@
+name: Defensive lab tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: labs/cyber-defense
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: |
+          python analyze_lab.py alerts fixtures/alerts.jsonl > /tmp/alert-summary.json
+          python analyze_lab.py network fixtures/network.csv > /tmp/network-summary.json
+          diff -u fixtures/expected-alert-summary.json /tmp/alert-summary.json
+          diff -u fixtures/expected-network-summary.json /tmp/network-summary.json
