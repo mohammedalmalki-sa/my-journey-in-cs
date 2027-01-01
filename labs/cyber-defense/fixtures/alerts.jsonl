@@ -1,0 +1,4 @@
+{"id":"synthetic-001","rule":"AUTH-001","severity":"medium"}
+{"id":"synthetic-002","rule":"AUTH-002","severity":"high"}
+{"id":"synthetic-003","rule":"FIM-001","severity":"medium"}
+{"id":"synthetic-004","rule":"IAM-001","severity":"medium"}
