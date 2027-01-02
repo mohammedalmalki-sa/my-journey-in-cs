@@ -22,6 +22,8 @@ The project models equipment, maintenance requests, technicians, suppliers and r
 
 Learning evidence includes table creation, data insertion, queries, joins and stored procedures. The full group report is not included.
 
+[Runnable portfolio adaptation](medical-equipment-maintenance/) — AI-assisted SQLite/Python version of the documented SQL learning work, with synthetic fixtures, integrity constraints, four reports, procedure-equivalent operations and 32 passing local automated tests. The original coursework used Oracle SQL/PLSQL; this adaptation is not the original team submission or an Oracle runtime verification.
+
 ## Secure Programming — Rust (CECY 211)
 
 **Type:** Level 3 coursework
