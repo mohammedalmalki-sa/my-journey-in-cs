@@ -12,7 +12,7 @@ The project models a simple cafe ordering workflow. My documented contribution f
 - Checked item selection range and rejected non-positive quantities.
 - Routed invalid input back to the order loop.
 
-The available source excerpt covers my input and control-flow portion, not a complete runnable team submission. An independent practice extension is to implement and test arithmetic bounds and a complete order summary.
+The available source excerpt covers my input and control-flow portion, not a complete runnable team submission. [Runnable practice adaptation](campus-cafe/) — AI-assisted completion of order arithmetic, bounded input parsing, and the final total. The local assembly-source model passed 24 test methods (446 modeled transcripts); one real-MARS integration test is pending because MARS was unavailable. This is not a reconstruction of the full team submission.
 
 ## Medical Equipment Maintenance System — Introduction to Databases
 
